@@ -575,5 +575,103 @@ export const blogPosts = [
       <p><strong>İnovasyon projelerinin başarısı nasıl ölçülür?</strong><br>Deney hızı, doğrulanan varsayımlar, pilot dönüşümü, yeni gelir, maliyet tasarrufu ve ölçeklenen proje sayısı birlikte değerlendirilmelidir.</p>
       <p><strong>Başarısız deneyler kaynak kaybı mıdır?</strong><br>Küçük bütçeyle kritik bir varsayımı erken çürüten deney, daha büyük ve maliyetli bir hatayı önlediği için değer üretir.</p>
     `
+  },
+  {
+    id: 15,
+    title: "B2B Satış Hunisi ve Lead Yönetimi Nasıl Kurulur?",
+    excerpt: "B2B satış hunisi ve lead yönetimi nasıl kurulur? Potansiyel müşterileri doğru sınıflandırın, satış sürecini ölçün ve dönüşüm oranlarını artırın.",
+    slug: "b2b-satis-hunisi-ve-lead-yonetimi-nasil-kurulur",
+    date: "4 Aralık 2026",
+    image: "/blog/b2b-satis-hunisi-lead-yonetimi.png",
+    focusKeyword: "B2B satış hunisi ve lead yönetimi",
+    content: `
+      <p>B2B satış süreçlerinde bir potansiyel müşterinin ilk temastan sözleşmeye ulaşması çoğu zaman haftalar veya aylar sürer. Birden fazla karar vericinin sürece katılması, tekliflerin özelleştirilmesi ve güven oluşturma ihtiyacı satış yönetimini karmaşık hâle getirir. <strong>B2B satış hunisi ve lead yönetimi</strong>, bu uzun yolculuğu görünür, ölçülebilir ve tekrarlanabilir bir sisteme dönüştürür.</p>
+      <p>Sağlıklı bir satış hunisi yalnızca kaç fırsatın bulunduğunu göstermez. Her potansiyel müşterinin hangi aşamada olduğunu, sonraki adıma geçmek için neye ihtiyaç duyduğunu ve satış ekibinin hangi fırsatlara öncelik vermesi gerektiğini açıklar. Böylece ekipler dağınık takip yöntemleri yerine ortak bir süreç ve veri diliyle çalışır.</p>
+
+      <h2>B2B Satış Hunisi Neden Gereklidir?</h2>
+      <p>Satış fırsatları yalnızca kişisel notlarda veya e-posta kutularında takip edildiğinde süreç kişilere bağımlı hâle gelir. Geciken geri dönüşler, unutulan görüşmeler ve yanlış önceliklendirilen fırsatlar gelir kaybına neden olur. Satış hunisi, potansiyel müşterileri standart aşamalara yerleştirerek sürecin tamamını görünür kılar.</p>
+      <p>Yöneticiler hunideki fırsat sayısını, toplam potansiyel geliri ve kapanış olasılığını izleyerek daha gerçekçi satış tahminleri oluşturabilir. Pazarlama ve satış ekipleri de hangi kanalların yalnızca trafik değil, gerçek ticari fırsat ürettiğini birlikte değerlendirebilir.</p>
+
+      <h2>Satış Hunisinin Temel Aşamaları</h2>
+      <p>Her şirketin satış modeli farklı olsa da etkili bir B2B hunisi genellikle farkındalık, lead, nitelikli fırsat, keşif, teklif, müzakere ve kapanış aşamalarından oluşur. Aşamaların isimlerinden daha önemli olan, her aşamaya giriş ve çıkış koşullarının net olmasıdır.</p>
+      <ul>
+        <li><strong>Lead:</strong> Markayla iletişim kurmuş ancak ihtiyacı ve uygunluğu henüz doğrulanmamış potansiyel müşteri.</li>
+        <li><strong>Nitelikli lead:</strong> Hedef müşteri profiline uyan, gerçek bir ihtiyacı ve ilerleme potansiyeli bulunan kişi veya şirket.</li>
+        <li><strong>Satış fırsatı:</strong> İhtiyaç, karar süreci, bütçe veya zamanlama hakkında yeterli bilgi edinilmiş görüşme.</li>
+        <li><strong>Teklif:</strong> Çözüm kapsamı, ticari koşullar ve beklenen iş değerinin müşteriye sunulduğu aşama.</li>
+        <li><strong>Kapanış:</strong> Fırsatın kazanıldığı, kaybedildiği veya belirli bir tarihe ertelendiği sonuç aşaması.</li>
+      </ul>
+
+      <h2>Lead Niteliklendirme Nasıl Yapılır?</h2>
+      <p>Her lead satış ekibinin aynı düzeyde zaman ayırmasını gerektirmez. Şirket büyüklüğü, sektör, ihtiyaç, karar yetkisi, bütçe ve satın alma zamanlaması gibi kriterler kullanılarak bir niteliklendirme modeli oluşturulmalıdır. İdeal Müşteri Profili ile uyum, lead puanlamasının temelini oluşturur.</p>
+      <p>Pazarlama etkileşimleri de satın alma niyeti hakkında sinyal verir. Fiyat sayfasını ziyaret etmek, vaka çalışması indirmek veya ürün demosu talep etmek farklı ağırlıklara sahip olabilir. Ancak otomatik puanlar satış görüşmesindeki gerçek ihtiyaç doğrulamasının yerini almamalıdır.</p>
+
+      <h2>Pazarlama ve Satış Ekipleri Nasıl Hizalanır?</h2>
+      <p>B2B büyümede en yaygın sorunlardan biri, pazarlamanın lead sayısına, satışın ise kapanan gelire odaklanmasıdır. Ekipler nitelikli lead tanımı, devir koşulları ve geri bildirim süresi konusunda ortak kurallar belirlemelidir. Satış tarafından reddedilen leadlerin nedenleri pazarlama ekibine düzenli olarak aktarılmalıdır.</p>
+      <p>Ortak hedefler, iki ekibin aynı müşteri yolculuğuna odaklanmasını sağlar. Kampanya kaynağından kapanan gelire kadar veri bağlantısı kurulduğunda pazarlama bütçesi en yüksek ticari değeri üreten kanallara yönlendirilebilir.</p>
+
+      <h2>Satış Hunisinde Hangi Metrikler İzlenmelidir?</h2>
+      <p>Aşama bazında dönüşüm oranı, ortalama satış süresi, fırsat başına değer, kazanma oranı ve kayıp nedenleri temel metriklerdir. Huninin belirli bir aşamasında olağan dışı yığılma varsa süreçte bir darboğaz bulunabilir. Örneğin çok sayıda teklif verilip az sözleşme imzalanıyorsa değer önerisi, fiyatlandırma veya karar vericiye erişim yeniden değerlendirilmelidir.</p>
+      <p>CRM sistemi yalnızca veri girilen bir arşiv değil, satış kararlarını destekleyen bir çalışma ortamı olarak tasarlanmalıdır. Zorunlu alanlar sınırlı tutulmalı, takip görevleri otomatikleştirilmeli ve raporlar ekiplerin günlük kararlarına hizmet etmelidir.</p>
+
+      <h2>Sürekli İyileştirme Nasıl Sağlanır?</h2>
+      <p>Satış hunisi bir kez kurulduktan sonra sabit kalmaz. Kazanılan ve kaybedilen fırsatlar düzenli olarak incelenmeli, müşteri itirazları sınıflandırılmalı ve aşama tanımları gerektiğinde güncellenmelidir. En başarılı satış temsilcilerinin yöntemleri ortak sürece aktarılmalıdır.</p>
+      <p>Medusa Global, satış hunisini müşteri profili, değer önerisi, pazarlama kanalları ve gelir hedefleriyle birlikte ele alır. Böylece lead yönetimi yalnızca operasyonel takip değil, sürdürülebilir büyümeyi destekleyen stratejik bir sistem hâline gelir.</p>
+
+      <h2>Sıkça Sorulan Sorular</h2>
+      <p><strong>Lead ile satış fırsatı arasındaki fark nedir?</strong><br>Lead henüz uygunluğu doğrulanmamış potansiyel müşteridir; satış fırsatında ihtiyaç ve ilerleme olasılığı hakkında yeterli bilgi bulunur.</p>
+      <p><strong>B2B satış hunisi kaç aşamadan oluşmalıdır?</strong><br>İş modeline göre değişir; ekibin kolayca uygulayabileceği beş ila yedi net aşama çoğu şirket için yeterlidir.</p>
+      <p><strong>CRM kullanmak zorunlu mudur?</strong><br>Küçük ekipler başlangıçta basit araçlar kullanabilir; fırsat sayısı arttıkça merkezi ve raporlanabilir bir CRM yapısı önemli hâle gelir.</p>
+      <p><strong>Satış tahmini nasıl daha güvenilir olur?</strong><br>Aşama koşulları standartlaştırılıp geçmiş dönüşüm oranları ve güncel fırsat verileri birlikte kullanıldığında tahmin doğruluğu artar.</p>
+    `
+  },
+  {
+    id: 16,
+    title: "İş Süreçlerinde Yapay Zekâ Otomasyonu Nasıl Uygulanır?",
+    excerpt: "Yapay zekâ otomasyonu ile tekrarlayan işleri azaltın, süreçleri hızlandırın ve insan kontrolünü koruyan ölçülebilir bir dönüşüm planı oluşturun.",
+    slug: "is-sureclerinde-yapay-zeka-otomasyonu-nasil-uygulanir",
+    date: "4 Aralık 2026",
+    image: "/blog/is-sureclerinde-yapay-zeka-otomasyonu.png",
+    focusKeyword: "iş süreçlerinde yapay zekâ otomasyonu",
+    content: `
+      <p>Şirketlerde çalışanların önemli bir bölümü veri aktarma, belge kontrol etme, rapor hazırlama ve tekrarlayan müşteri taleplerini yanıtlama gibi rutin işlere zaman ayırır. <strong>İş süreçlerinde yapay zekâ otomasyonu</strong>, bu görevleri hızlandırırken çalışanların analiz, karar ve müşteri ilişkileri gibi daha yüksek değerli alanlara odaklanmasını sağlar.</p>
+      <p>Ancak her sürece yapay zekâ eklemek verimlilik yaratmaz. Başarılı uygulamalar, net bir iş problemini çözer, güvenilir veriyle çalışır ve insan kontrolünün nerede gerekli olduğunu baştan tanımlar. Teknoloji seçmeden önce sürecin amacı, maliyeti, hata noktaları ve beklenen sonuçları anlaşılmalıdır.</p>
+
+      <h2>Yapay Zekâ Otomasyonu ile Klasik Otomasyon Arasındaki Fark</h2>
+      <p>Klasik otomasyon, önceden tanımlanmış kuralları tekrar eden ve yapılandırılmış görevlerde etkilidir. Yapay zekâ destekli otomasyon ise metin, görüntü ve doğal dil gibi değişken girdileri yorumlayabilir; sınıflandırma, özetleme, tahmin ve öneri gibi görevleri yerine getirebilir.</p>
+      <p>İki yaklaşım birbirinin alternatifi değildir. En güvenilir sistemler, deterministik iş kurallarını klasik otomasyonla yürütürken belirsiz içeriklerin değerlendirilmesinde yapay zekâdan yararlanır. Kritik kararlar ve istisnalar için insan onayı korunur.</p>
+
+      <h2>Hangi Süreçler Otomasyona Uygundur?</h2>
+      <p>Yüksek hacimli, tekrarlayan ve açık başarı kriterleri bulunan işler öncelikli adaylardır. Sürecin girdileri dijital ortamda bulunmalı ve hatanın olası etkisi değerlendirilmelidir. Çok seyrek gerçekleşen veya her seferinde tamamen farklı uzmanlık gerektiren işler ilk pilot için uygun olmayabilir.</p>
+      <ul>
+        <li><strong>Belge işleme:</strong> Fatura, form ve sözleşmelerden veri çıkarma ve ilgili sisteme aktarma.</li>
+        <li><strong>Müşteri hizmetleri:</strong> Talepleri sınıflandırma, bilgi tabanından yanıt taslağı oluşturma ve doğru ekibe yönlendirme.</li>
+        <li><strong>Satış operasyonu:</strong> Görüşme notlarını özetleme, CRM kayıtlarını güncelleme ve sonraki adımları önerme.</li>
+        <li><strong>Finans ve raporlama:</strong> Anormal işlemleri belirleme, verileri birleştirme ve yönetim raporu taslağı hazırlama.</li>
+        <li><strong>İnsan kaynakları:</strong> Başvuruları sınıflandırma, çalışan sorularını yanıtlama ve eğitim içeriklerini kişiselleştirme.</li>
+      </ul>
+
+      <h2>Uygulama Yol Haritası Nasıl Oluşturulur?</h2>
+      <p>İlk olarak mevcut süreç adım adım haritalandırılmalı, işlem süresi, hata oranı ve çalışan eforu ölçülmelidir. Ardından otomasyonun hedefi belirlenir. Amaç yalnızca zaman kazanmak değil; kaliteyi artırmak, yanıt süresini kısaltmak veya müşteri deneyimini iyileştirmek de olabilir.</p>
+      <p>Kapsamı sınırlı bir pilotla başlamak teknik ve operasyonel riskleri azaltır. Pilot için başlangıç değerleri ve başarı kriterleri önceden kaydedilmelidir. Sonuçlar doğrulandıktan sonra entegrasyon, kullanıcı eğitimi ve yönetişim adımlarıyla sistem ölçeklenebilir.</p>
+
+      <h2>Veri Güvenliği ve İnsan Kontrolü</h2>
+      <p>Yapay zekâ sistemine hangi verilerin gönderildiği, nerede işlendiği ve ne kadar süre saklandığı açıkça bilinmelidir. Kişisel veriler, ticari sırlar ve müşteri bilgileri için erişim yetkileri ve kullanım kuralları tanımlanmalıdır. Hassas içerikler uygun güvenlik önlemleri olmadan genel amaçlı sistemlere aktarılmamalıdır.</p>
+      <p>Finansal, hukuki veya müşteri üzerinde önemli etkisi olan kararlarda insan onayı zorunlu tutulmalıdır. Sistemin ürettiği sonuçların kaynağı, güven düzeyi ve yapılan değişiklikler izlenebilir olmalıdır. İnsan denetimi yalnızca hata yakalamak için değil, sürecin sorumluluğunu korumak için de gereklidir.</p>
+
+      <h2>Başarı Nasıl Ölçülür?</h2>
+      <p>Otomasyon öncesi ve sonrası işlem süresi, maliyet, hata oranı, müşteri yanıt süresi ve çalışan memnuniyeti karşılaştırılmalıdır. Yalnızca üretilen çıktı sayısına bakmak yanıltıcı olabilir; doğruluk ve iş sonucuna katkı birlikte değerlendirilmelidir.</p>
+      <p>Model performansı zaman içinde değişebileceği için düzenli kalite kontrolleri yapılmalıdır. Hatalı sonuçlar, istisnalar ve kullanıcı geri bildirimleri sistemi geliştirmek üzere kayıt altına alınmalıdır. Beklenen faydayı üretmeyen otomasyonlar yeniden tasarlanmalı veya durdurulmalıdır.</p>
+
+      <h2>Değişim Yönetimi Neden Önemlidir?</h2>
+      <p>Çalışanlar sistemin hangi görevleri üstleneceğini ve rollerinin nasıl değişeceğini bilmelidir. Eğitim, açık iletişim ve pilot sürece kullanıcıların katılımı benimsemeyi artırır. Yapay zekâ çalışanların yerine geçen belirsiz bir tehdit olarak değil, tekrarlayan yükü azaltan bir yardımcı olarak konumlandırılmalıdır.</p>
+      <p>Medusa Global, yapay zekâ otomasyonunu teknoloji seçiminin ötesinde süreç, veri, güvenlik ve insan boyutlarıyla ele alır. Bu yaklaşım şirketlerin kontrollü pilotlarla başlamasını, sonuçları ölçmesini ve kanıtlanan çözümleri sürdürülebilir biçimde ölçeklemesini sağlar.</p>
+
+      <h2>Sıkça Sorulan Sorular</h2>
+      <p><strong>Yapay zekâ otomasyonuna hangi süreçten başlanmalıdır?</strong><br>Yüksek hacimli, tekrarlayan, ölçülebilir ve hata riski yönetilebilir bir süreç ilk pilot için uygundur.</p>
+      <p><strong>Yapay zekâ çalışanların yerini alır mı?</strong><br>Çoğu uygulamada amaç görevlerin belirli bölümlerini otomatikleştirerek çalışanların daha yüksek değerli işlere odaklanmasını sağlamaktır.</p>
+      <p><strong>Küçük işletmeler yapay zekâ otomasyonu kullanabilir mi?</strong><br>Evet. Sınırlı kapsamlı ve hazır entegrasyonlara dayanan pilotlar düşük maliyetle başlayabilir.</p>
+      <p><strong>Otomasyon ne kadar sürede sonuç verir?</strong><br>Sürecin ve entegrasyonların karmaşıklığına göre değişir; iyi sınırlandırılmış pilotlarda sonuçlar birkaç hafta içinde ölçülebilir.</p>
+    `
   }
 ];
