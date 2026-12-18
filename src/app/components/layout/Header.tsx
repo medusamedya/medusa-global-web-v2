@@ -19,7 +19,7 @@ export default function Header() {
       setIsScrolled(window.scrollY > 20);
     };
 
-    window.addEventListener("scroll", handleScroll);
+    window.addEventListener("scroll", handleScroll, { passive: true });
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
@@ -32,7 +32,7 @@ export default function Header() {
       <header
         className={`fixed top-0 left-0 w-full z-50 transition-all duration-500 ease-[cubic-bezier(0.32,0.72,0,1)] ${
           isScrolled
-            ? "bg-[var(--bg-header)] backdrop-blur-xl border-b border-[var(--border-color)] py-4 shadow-2xl"
+            ? "bg-[var(--bg-header)] backdrop-blur-xl py-4 shadow-2xl"
             : "bg-transparent py-6 sm:py-7"
         }`}
       >

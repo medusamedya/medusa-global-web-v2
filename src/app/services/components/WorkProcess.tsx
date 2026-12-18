@@ -25,7 +25,7 @@ const processSteps = [
 
 export default function WorkProcess() {
   return (
-    <section className="relative w-full py-24 bg-background transition-colors duration-500 overflow-hidden border-t border-medusa-border/20">
+    <section className="relative w-full py-24 bg-background transition-colors duration-500 overflow-hidden">
       <div className="container mx-auto px-6 relative z-10">
         
         {/* =========================================

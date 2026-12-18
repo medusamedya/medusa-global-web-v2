@@ -36,7 +36,7 @@ const processData: ProcessItem[] = [
 
 export default function ProcessSection() {
   return (
-    <section className="relative w-full py-24 bg-background transition-colors duration-500 overflow-hidden border-t border-medusa-border/20">
+    <section className="relative w-full py-24 bg-background transition-colors duration-500 overflow-hidden">
       <div className="container mx-auto px-6 relative z-10">
         {/* --- ÜST BAŞLIK VE AÇIKLAMA --- */}
         <div className="flex flex-col items-center text-center max-w-4xl mx-auto mb-4 space-y-6">

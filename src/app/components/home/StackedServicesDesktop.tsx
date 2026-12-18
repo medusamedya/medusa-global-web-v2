@@ -32,7 +32,7 @@ export default function StackedServicesDesktop({ data }: { data: StackData[] }) 
           start: "top top",
           end: "+=250%",
           pin: true,
-          scrub: 1,
+          scrub: 0.2,
           pinSpacing: true, 
         },
       });
@@ -48,13 +48,13 @@ export default function StackedServicesDesktop({ data }: { data: StackData[] }) 
       });
 
       gsap.to(progressRef.current, {
-        height: "100%",
+        scaleY: 1,
         ease: "none",
         scrollTrigger: {
           trigger: sectionRef.current,
           start: "top top",
           end: "+=250%",
-          scrub: 1,
+          scrub: 0.2,
         },
       });
     }, sectionRef);
@@ -130,7 +130,7 @@ export default function StackedServicesDesktop({ data }: { data: StackData[] }) 
       <div className="absolute right-3 md:right-40 top-1/2 -translate-y-1/2 hidden lg:flex flex-col items-center gap-4 z-50">
         <span className="font-sans text-[16px] text-medusa-text-secondary tracking-widest rotate-90 mb-6 opacity-60 transition-colors duration-300">KAYDIR</span>
         <div className="relative w-1 h-[25vh] bg-medusa-border/20 rounded-full overflow-hidden transition-colors duration-300">
-          <div ref={progressRef} className="absolute top-0 left-0 w-full h-0 bg-medusa-purple-light shadow-[0_0_15px_var(--color-medusa-secondary)] rounded-full" />
+          <div ref={progressRef} className="absolute inset-0 bg-medusa-purple-light shadow-[0_0_15px_var(--color-medusa-secondary)] rounded-full origin-top scale-y-0" />
         </div>
       </div>
     </section>

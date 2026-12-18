@@ -28,7 +28,7 @@ const expectationsData = [
 
 export default function ExpectationsSection() {
   return (
-    <section className="relative w-full py-24 bg-background border-t border-medusa-border/20 overflow-hidden z-10">
+    <section className="relative w-full py-24 bg-background overflow-hidden z-10">
       <div className="container mx-auto px-6 relative z-10 max-w-7xl">
         
         {/* =========================================

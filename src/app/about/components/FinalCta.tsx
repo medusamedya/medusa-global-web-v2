@@ -12,8 +12,7 @@ import Link from "next/link";
 export default function FinalCta() {
   return (
     // bg-background kuralı korundu, flex mimarisi ile ekran tam ortadan ikiye bölündü.
-    // border-t ile üstteki section'dan çok şık ve ince bir çizgi ile ayrıldı.
-    <section className="relative w-full bg-background transition-colors duration-500 overflow-hidden z-10 flex flex-col lg:flex-row border-t border-white/5 mt-8">
+    <section className="relative w-full bg-background transition-colors duration-500 overflow-hidden z-10 flex flex-col lg:flex-row mt-8">
       
       {/* =========================================
           SOL TARAF: SINIRSIZ SİNEMATİK GÖRSEL
