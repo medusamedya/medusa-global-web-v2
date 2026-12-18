@@ -775,5 +775,78 @@ export const blogPosts = [
       <p><strong>Optimizasyon yalnızca maliyet azaltmak mıdır?</strong><br>Hayır. Değer önerisini, gelir kaynaklarını, fiyatlandırmayı, kanalları ve müşteri deneyimini geliştirmeyi de kapsar.</p>
       <p><strong>Yeni model nasıl güvenli biçimde test edilir?</strong><br>Sınırlı müşteri grubu veya pazar üzerinde ölçülebilir pilot deneyler yapılarak risk azaltılabilir.</p>
     `
+  },
+  {
+    id: 19,
+    title: "Tedarik Zinciri Dayanıklılığı Nasıl Güçlendirilir?",
+    excerpt: "Tedarik zinciri dayanıklılığı için riskleri haritalayın, alternatif kaynaklar geliştirin ve operasyonunuzu belirsizliklere karşı daha çevik hâle getirin.",
+    slug: "tedarik-zinciri-dayanikliligi-nasil-guclendirilir",
+    date: "18 Aralık 2026",
+    image: "/blog/tedarik-zinciri-dayanikliligi.png",
+    focusKeyword: "tedarik zinciri dayanıklılığı",
+    content: `
+      <p>Küresel pazarlarda yaşanan lojistik kesintiler, maliyet dalgalanmaları ve jeopolitik riskler tedarik zincirinin yalnızca operasyonel bir konu olmadığını gösteriyor. <strong>Tedarik zinciri dayanıklılığı</strong>, şirketin kritik girdileri sürdürülebilir biçimde temin etmesini, değişen koşullara hızlı yanıt vermesini ve müşteriye verdiği sözü korumasını sağlayan stratejik bir yetkinliktir.</p>
+      <p>Dayanıklı bir zincir en ucuz kaynağı bulmaktan çok, risk ile verimlilik arasında doğru dengeyi kurar. Tek tedarikçiye bağımlılık, görünmeyen alt tedarikçiler, uzun teslim süreleri ve zayıf veri akışı kriz anında büyüyen kırılganlıklar yaratır. Bu nedenle tedarik yapısı düzenli olarak haritalanmalı ve iş hedefleriyle birlikte yönetilmelidir.</p>
+
+      <h2>Tedarik Zinciri Riskleri Nasıl Haritalanır?</h2>
+      <p>İlk adım, kritik ürün ve hizmetlerin hangi tedarikçiler, lokasyonlar ve lojistik kanallardan geçtiğini görünür hâle getirmektir. Her girdinin iş sürekliliği üzerindeki etkisi, ikame edilebilirliği ve yeniden tedarik süresi değerlendirilmelidir.</p>
+      <ul>
+        <li><strong>Tedarikçi yoğunluğu:</strong> Kritik bir girdinin tek kaynağa bağlı olup olmadığı incelenir.</li>
+        <li><strong>Coğrafi risk:</strong> Bölgesel afet, mevzuat ve siyasi gelişmelerin etkisi değerlendirilir.</li>
+        <li><strong>Finansal sağlık:</strong> Tedarikçilerin sürdürülebilirliği ve kapasite riski izlenir.</li>
+        <li><strong>Görünürlük:</strong> Alt tedarikçiler, stoklar ve sevkiyat durumları veriyle takip edilir.</li>
+      </ul>
+
+      <h2>Alternatif Kaynak ve Stok Stratejisi</h2>
+      <p>Tek bir tedarikçiye bağlı kalmak maliyet avantajı sağlayabilir; ancak kesinti riskini artırır. Kritik kalemler için alternatif kaynakların önceden doğrulanması, teknik standartların uyumlandırılması ve gerektiğinde devreye girecek tedarik planlarının hazırlanması gerekir.</p>
+      <p>Stok seviyeleri de yalnızca geçmiş tüketime göre belirlenmemelidir. Teslim süresi, talep belirsizliği ve kritik hizmet seviyesi birlikte ele alınarak güvenlik stoğu tasarlanmalıdır. Aşırı stok sermayeyi bağlarken yetersiz stok müşteri deneyimini ve geliri riske atar.</p>
+
+      <h2>Veri ve Teknoloji ile Erken Uyarı</h2>
+      <p>Satın alma, stok, satış ve lojistik verileri ortak bir görünümde birleştirildiğinde risk sinyalleri daha erken fark edilir. Teslimat gecikmeleri, fiyat değişimleri, sipariş dalgalanmaları ve tedarikçi performansı düzenli göstergelerle izlenebilir.</p>
+      <p>Medusa Global, tedarik zinciri dayanıklılığını süreç, veri, finans ve stratejik kaynak yönetimiyle birlikte ele alır. Böylece şirketler kriz anında tepki vermek yerine riskleri önceden görüp kontrollü aksiyon alabilir.</p>
+
+      <h2>Sıkça Sorulan Sorular</h2>
+      <p><strong>Tedarik zinciri dayanıklılığı yalnızca büyük şirketler için mi gereklidir?</strong><br>Hayır. Küçük işletmelerde tek tedarikçiye bağımlılık daha yüksek olabildiği için risk analizi özellikle önemlidir.</p>
+      <p><strong>Çoklu tedarikçi kullanmak maliyeti artırmaz mı?</strong><br>Artırabilir; ancak kritik kesintilerin yaratacağı gelir ve itibar kaybı ile birlikte değerlendirilmelidir.</p>
+      <p><strong>Güvenlik stoğu nasıl belirlenir?</strong><br>Talep değişkenliği, teslim süresi, hedef hizmet seviyesi ve stok maliyeti birlikte analiz edilmelidir.</p>
+    `
+  },
+  {
+    id: 20,
+    title: "Sürdürülebilirlik ve ESG Stratejisi Nasıl Oluşturulur?",
+    excerpt: "Sürdürülebilirlik ve ESG stratejisi oluştururken çevresel, sosyal ve yönetişim hedeflerini iş sonuçlarıyla uyumlu ölçülebilir bir plana dönüştürün.",
+    slug: "surdurulebilirlik-esg-stratejisi-nasil-olusturulur",
+    date: "18 Aralık 2026",
+    image: "/blog/surdurulebilirlik-esg-stratejisi.png",
+    focusKeyword: "sürdürülebilirlik ve ESG stratejisi",
+    content: `
+      <p>Sürdürülebilirlik artık yalnızca kurumsal iletişimde kullanılan bir kavram değil; yatırım, tedarik, müşteri tercihi ve mevzuat kararlarını etkileyen stratejik bir iş alanıdır. <strong>Sürdürülebilirlik ve ESG stratejisi</strong>, çevresel etkileri, sosyal sorumlulukları ve kurumsal yönetişim ilkelerini şirketin büyüme hedefleriyle birlikte yönetmeyi sağlar.</p>
+      <p>Başarılı bir strateji genel vaatlerden değil, ölçülebilir önceliklerden oluşur. Şirketin en önemli etkileri ve riskleri belirlenmeli, kaynakların hangi alanlarda iyileştirme yaratacağı analiz edilmeli ve ilerleme şeffaf biçimde raporlanmalıdır. ESG çalışmaları iş modelinden kopuk yürütüldüğünde kalıcı sonuç üretmez.</p>
+
+      <h2>ESG'nin Üç Boyutu</h2>
+      <ul>
+        <li><strong>Çevresel:</strong> Enerji kullanımı, emisyonlar, atık, su ve kaynak verimliliği.</li>
+        <li><strong>Sosyal:</strong> Çalışan hakları, iş sağlığı, çeşitlilik, müşteri ve toplum etkisi.</li>
+        <li><strong>Yönetişim:</strong> Etik, risk yönetimi, şeffaflık, veri güvenliği ve hesap verebilirlik.</li>
+      </ul>
+      <p>Her şirketin önceliği sektöre, ölçeğe ve değer zincirine göre farklıdır. Önemlilik analizi yapılarak hem paydaşlar hem de şirket performansı açısından en etkili konular sıralanmalıdır.</p>
+
+      <h2>Ölçülebilir Hedefler Nasıl Belirlenir?</h2>
+      <p>“Daha sürdürülebilir olmak” eyleme geçirilebilir bir hedef değildir. Enerji tüketimini belirli bir oranda azaltmak, tedarikçilerin belirli bölümünü etik standartlara göre değerlendirmek veya çalışan güvenliği göstergelerini iyileştirmek gibi net hedefler oluşturulmalıdır.</p>
+      <p>Hedeflerin başlangıç verisi, sorumlusu, zaman planı ve ölçüm yöntemi tanımlanmalıdır. Veri bulunmayan alanlarda önce ölçüm altyapısı kurulması gerekebilir. İlerleme raporları yalnızca başarıları değil, hedeflerden sapmaları ve düzeltici aksiyonları da göstermelidir.</p>
+
+      <h2>ESG İş Modeline Nasıl Entegre Edilir?</h2>
+      <p>Sürdürülebilirlik hedefleri satın alma, ürün tasarımı, operasyon, insan kaynakları ve finans kararlarına bağlanmalıdır. Enerji verimli süreçlerin maliyeti ve geri dönüşü, çalışan bağlılığının üretkenliğe etkisi ve etik tedarikin risk azaltma katkısı iş planında görünür olmalıdır.</p>
+      <p>Bu yaklaşım ESG'yi ayrı bir raporlama görevi olmaktan çıkarır ve rekabet avantajına dönüştürür. Müşteriler, yatırımcılar ve çalışanlar şirketin verdiği söz ile günlük uygulamalar arasındaki tutarlılığı daha fazla önemsemektedir.</p>
+
+      <h2>Yönetişim ve Güvenilir Raporlama</h2>
+      <p>ESG verilerinin sahibi, doğrulama yöntemi ve raporlama sıklığı açıkça belirlenmelidir. Farklı departmanların aynı göstergeleri farklı hesaplaması güvenilirliği zedeler. Yönetim kurulu veya üst yönetim hedefleri sahiplenmeli, riskler ve ilerleme düzenli biçimde gözden geçirilmelidir.</p>
+      <p>Medusa Global, sürdürülebilirlik stratejisini şirketin ticari hedefleri, operasyonel kapasitesi ve paydaş beklentileriyle birlikte tasarlar. Böylece sürdürülebilirlik iddiaları kanıtlanabilir aksiyonlara ve uzun vadeli iş değerine dönüşür.</p>
+
+      <h2>Sıkça Sorulan Sorular</h2>
+      <p><strong>ESG ile sürdürülebilirlik aynı şey midir?</strong><br>Sürdürülebilirlik geniş bir yaklaşımı ifade eder; ESG ise çevresel, sosyal ve yönetişim performansını yapılandırılmış biçimde değerlendiren bir çerçevedir.</p>
+      <p><strong>ESG stratejisine nereden başlanmalıdır?</strong><br>Paydaş beklentileri ve şirket etkileri analiz edilerek öncelikli ve ölçülebilir konular belirlenmelidir.</p>
+      <p><strong>ESG yalnızca raporlama ekibinin sorumluluğu mudur?</strong><br>Hayır. Hedeflerin gerçekleşmesi için tüm iş birimleri ve üst yönetim sorumluluk almalıdır.</p>
+    `
   }
 ];
